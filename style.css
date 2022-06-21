@@ -1,0 +1,364 @@
+/* General */
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: Helvetica;
+}
+
+h1 {
+  text-shadow: 1px 1px black;
+}
+
+a,
+a:hover {
+  color: black;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+hr {
+  color: #ebeded;
+}
+
+.row {
+  margin-right: 0;
+}
+
+header,
+main {
+  background-color: #f6f8f9;
+}
+
+.home,
+#world-news {
+  padding: 6.25rem 8.75rem;
+}
+
+.profile-img {
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.profile-img-article {
+  height: 2.5rem;
+  width: 2.5rem;
+}
+
+.muted-text {
+  color: #a6adb4;
+}
+
+.links a,
+.card-img-overlay,
+footer,
+footer a,
+footer .nav-link,
+footer .input-group-text {
+  color: white;
+}
+
+.input-group {
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.input-group-text {
+  background-color: inherit;
+}
+
+#basic-addon1,
+.breadcrumb,
+.form-control {
+  background-color: inherit;
+  border: none;
+}
+
+.form-control:focus,
+.custom-select:focus,
+.form-control::after,
+.custom-select::after {
+  box-shadow: none;
+  border-color: black;
+}
+
+/* Header */
+
+/* Still needs work */
+
+header .nav-link {
+  color: #343638;
+}
+
+header .btn {
+  display: none;
+}
+
+.profile-img-nav {
+  height: calc(2rem - 2px);
+  width: calc(2rem - 2px);
+}
+
+/* Home page hero section */
+
+.top-overlay {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: calc(2rem - 2px);
+  top: 14rem;
+  right: 8.75rem;
+  left: 8.75rem;
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  gap: calc(5rem + 6px);
+}
+
+.bottom-overlay-left {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  position: absolute;
+  bottom: calc(3rem + 2px);
+  left: calc(3rem + 2px);
+}
+
+.bottom-overlay-right {
+  position: absolute;
+  padding: calc(2rem - 2px);
+  bottom: 2.5rem;
+  right: 2.5rem;
+  border: 1px dashed white;
+  border-radius: 5px;
+}
+
+.bottom-overlay-right h5 {
+  color: #fa6980;
+}
+
+.smaller-screen-next {
+  display: none;
+}
+
+/* Home page top articles section */
+
+aside {
+  border-right: 2px solid #ebeded;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+aside article {
+  padding-right: calc(3rem + 2px);
+}
+
+aside a {
+  text-decoration: underline;
+}
+
+.smaller-screen-cutter {
+  display: none;
+}
+
+.top-articles {
+  gap: 2.5rem;
+  padding-left: calc(3rem + 2px);
+}
+
+.author {
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.article {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* World news section */
+
+#world-news {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding-top: 2.5rem;
+}
+
+.overlay-center {
+  text-shadow: 1px 1px black;
+  top: 155px;
+  bottom: 155px;
+  right: 110px;
+  left: 110px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding: 15%;
+}
+
+form .btn {
+  background-color: #fa6980;
+  border: 1px solid white;
+  color: #ebeded;
+  border-radius: 5px;
+  padding: calc(1rem - 4px) calc(2rem - 2px);
+}
+
+form .btn:hover {
+  background-color: #ff3153;
+  color: white;
+}
+
+form .btn:active {
+  box-shadow: none;
+}
+
+.article-title {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.article-focused {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.page-link {
+  color: black;
+  border: none;
+  background-color: inherit;
+}
+
+.page-link-active {
+  text-decoration: underline;
+  text-underline-position: below;
+  text-underline-offset: 5px;
+}
+
+/* Footer */
+
+/* Modify padding */
+footer {
+  background-color: #a6adb4;
+  padding: 3.75rem 7rem;
+  gap: 1rem;
+}
+
+footer .input-group {
+  border: 1px solid white;
+}
+
+@media (max-width: 1150px) {
+  header .btn {
+    display: inline;
+  }
+
+  main,
+  footer {
+    text-align: center;
+  }
+
+  /* Figure out a way to center them efficiently */
+  .wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 15%;
+    gap: 3rem;
+  }
+
+  .top-overlay,
+  .bottom-overlay-left {
+    position: static;
+  }
+
+  .bottom-overlay-right {
+    display: none;
+  }
+
+  .smaller-screen-next {
+    display: flex;
+  }
+
+  .home {
+    display: flex;
+    flex-direction: column;
+    gap: calc(3rem + 2px);
+  }
+
+  .overlay-center {
+    right: 10%;
+    left: 10%;
+    top: 15%;
+    bottom: 15%;
+  }
+
+  .author {
+    flex-direction: column;
+  }
+
+  aside {
+    border: none;
+  }
+
+  .smaller-screen-cutter {
+    display: block;
+  }
+
+  aside article {
+    padding-right: 0;
+  }
+
+  .top-articles {
+    padding-left: 0;
+  }
+
+  .home,
+  #world-news {
+    padding: 10%;
+  }
+
+  .nav-and-profile,
+  .nav-and-profile .nav-link {
+    display: none;
+  }
+
+  form {
+    align-items: stretch;
+  }
+
+  .article-focused-start {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+
+  .article-cont {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 2.5rem;
+  }
+}
